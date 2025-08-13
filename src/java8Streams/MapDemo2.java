@@ -1,0 +1,20 @@
+package java8Streams;
+
+import java.util.Arrays;
+import java.util.List;
+
+public class MapDemo2 {
+
+	public static void main(String[] args) {
+		
+		List<String> vehicles=Arrays.asList("bus", "car","bicycle","flight","train");
+		
+		for (String name:vehicles) {
+			System.out.println(name.length());
+		}
+		
+		vehicles.stream().map(str -> str.length()).forEach(leng -> System.out.println(leng));
+
+	}
+
+}
